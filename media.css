@@ -1,0 +1,51 @@
+@media (max-width: 900px) {
+  .info-container h3 {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 850px) {
+  .info-container h3 {
+    font-size: 1.4rem;
+  }
+  .info-container > p {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 800px) {
+  .info-container > p {
+    font-size: 1.1rem;
+  }
+}
+@media (max-width: 750px) {
+  .info-container h3 {
+    font-size: 1.2rem;
+  }
+  .info-container > p {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 650px) {
+  .main-container {
+    padding: 1rem;
+  }
+  .image-container {
+    height: 18rem;
+  }
+  .info-container > p {
+    font-size: 0.7rem;
+  }
+}
+@media (max-width: 560px) {
+  .image-container {
+    height: 15rem;
+  }
+  .info-container > p {
+    font-size: 0.6rem;
+  }
+  .ethereum {
+    font-size: 0.8rem;
+  }
+  .colck {
+    font-size: 0.8rem;
+  }
+}
